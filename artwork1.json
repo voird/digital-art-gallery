@@ -1,0 +1,11 @@
+{
+  "name": "Crystal Island",
+  "description": "A fantasy digital artwork featuring a mysterious crystal island.",
+  "image": "https://raw.githubusercontent.com/voird/digital-art-gallery/main/crystal-island.png",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Fantasy"
+    }
+  ]
+}
