@@ -1,0 +1,11 @@
+{
+  "name": "Neon City",
+  "description": "A futuristic city illuminated by neon lights.",
+  "image": "https://raw.githubusercontent.com/voird/digital-art-gallery/main/neon-city.png",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Cyberpunk"
+    }
+  ]
+}
