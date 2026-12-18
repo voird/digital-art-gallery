@@ -1,0 +1,11 @@
+{
+  "name": "Cosmic Dreams",
+  "description": "An abstract digital artwork inspired by outer space.",
+  "image": "https://raw.githubusercontent.com/voird/digital-art-gallery/main/cosmic-dreams.png",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Space"
+    }
+  ]
+}
